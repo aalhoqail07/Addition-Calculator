@@ -13,9 +13,5 @@ public class Calc{
         double sum = num1 + num2;
 
         System.out.println(sum);
-
-
-
-
     }
 }
